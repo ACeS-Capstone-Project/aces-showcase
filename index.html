@@ -1,174 +1,34 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101e33">
-  <meta name="description" content="ACeS is a Kennesaw State University capstone for evidence-traceable quarterly cybersecurity reporting. Explore the Acme Co. demo and meet the team.">
-  <title>ACeS · Agentic Customer Success</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="gallery.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101e33">
+<meta name="description" content="ACeS final project submission. P31-01, CS 4850 Section 01, Fall 2026. Team, project PDFs, presentation video and GitHub.">
+<title>ACeS · CS 4850 Final Project</title><link rel="stylesheet" href="styles.css">
 </head>
-<body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="wordmark" href="#top" aria-label="ACeS home"><span class="mark" aria-hidden="true"></span>ACeS</a>
-      <nav aria-label="Main navigation">
-        <a href="#project">Project</a>
-        <a href="#demo">Demo</a>
-        <a href="#about">About us</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" id="project" aria-labelledby="project-title">
-      <div class="wrap hero-inner">
-        <div>
-          <p class="eyebrow hero-kicker">Cyber Security Agentic Customer Success</p>
-          <h1 id="project-title">Quarterly security reports, backed by <em>evidence.</em></h1>
-          <p class="hero-description">ACeS turns service desk tickets and endpoint activity into a quarterly review. Customer success teams can trace each metric to its source, edit the draft, and approve it for export.</p>
-          <a class="button" href="#demo">Explore the Acme Co. demo <span aria-hidden="true">↓</span></a>
-        </div>
-        <figure class="hero-figure">
-          <div class="preview-bar"><span class="status-dot"></span> ACeS reviewer workspace <span class="preview-period">Q3 2026</span></div>
-          <a class="screenshot" href="assets/acme-edit.webp" aria-label="Enlarge the Acme Co. slide editor screenshot">
-            <img src="assets/acme-edit.webp" width="859" height="484" alt="The Acme Co. quarterly review slide with its headline selected for editing.">
-          </a>
-          <figcaption>Acme Co. quarterly service review <span>Synthetic data</span></figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="workflow" aria-label="How ACeS works">
-      <div class="wrap workflow-inner">
-        <article>
-          <h2>Collect within scope</h2>
-          <p>Read-only agents pull Zoho Analytics and SentinelOne records for one customer and reporting window.</p>
-        </article>
-        <article>
-          <h2>Calculate from evidence</h2>
-          <p>ACeS validates the records and keeps each metric tied to its calculation and supporting evidence.</p>
-        </article>
-        <article>
-          <h2>Review and export</h2>
-          <p>Reviewers refine the narrative, check the figures, and finalize the report for PowerPoint or PDF export.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="demo section-pad" id="demo" aria-labelledby="demo-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Q3 2026 · Synthetic data</p>
-            <h2 id="demo-title">The Acme Co. demo</h2>
-          </div>
-          <p>Follow a quarterly review from the first data pull through the peer-review checklist. Select a screenshot to enlarge it.</p>
-        </div>
-        <div class="gallery">
-          <figure class="shot">
-            <a class="shot-image screenshot" href="assets/acme-build.webp" aria-label="Enlarge the report build screenshot">
-              <img src="assets/acme-build.webp" width="732" height="580" loading="lazy" alt="Acme Co. build progress showing customer scope, evidence validation, metrics, insights, and report assembly.">
-              <span class="enlarge" aria-hidden="true">↗</span>
-            </a>
-            <figcaption>
-              <h3>Build the quarterly review</h3>
-              <p>Watch ACeS scope the request, validate the records, and calculate the metrics.</p>
-            </figcaption>
-          </figure>
-          <figure class="shot">
-            <a class="shot-image screenshot" href="assets/acme-edit.webp" aria-label="Enlarge the draft editing screenshot">
-              <img src="assets/acme-edit.webp" width="859" height="484" loading="lazy" alt="Acme Co. slide editor with editable headline and a verified chart.">
-              <span class="enlarge" aria-hidden="true">↗</span>
-            </a>
-            <figcaption>
-              <h3>Edit the draft</h3>
-              <p>Revise the headline while the chart values stay tied to the calculated facts.</p>
-            </figcaption>
-          </figure>
-          <figure class="shot">
-            <a class="shot-image screenshot" href="assets/acme-evidence.webp" aria-label="Enlarge the evidence detail screenshot">
-              <img src="assets/acme-evidence.webp" width="346" height="382" loading="lazy" alt="Insight detail panel describing three actionable cases and offering an Explain This Number link.">
-              <span class="enlarge" aria-hidden="true">↗</span>
-            </a>
-            <figcaption>
-              <h3>Inspect the evidence</h3>
-              <p>Open a finding and use Explain This Number to follow the metric back to its inputs.</p>
-            </figcaption>
-          </figure>
-          <figure class="shot">
-            <a class="shot-image screenshot" href="assets/acme-review.webp" aria-label="Enlarge the peer-review checklist screenshot">
-              <img src="assets/acme-review.webp" width="381" height="364" loading="lazy" alt="Acme Co. peer-review checklist with the reviewer confirmation checked.">
-              <span class="enlarge" aria-hidden="true">↗</span>
-            </a>
-            <figcaption>
-              <h3>Submit for peer review</h3>
-              <p>Confirm the checklist before sending the draft to a reviewer for approval.</p>
-            </figcaption>
-          </figure>
-        </div>
-        <p class="image-credit">Screenshots from the 7371-UC ACeS Flash Showcase.</p>
-      </div>
-    </section>
-
-    <section class="about section-pad" id="about" aria-labelledby="about-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Kennesaw State University · Fall 2026</p>
-            <h2 id="about-title">About us</h2>
-          </div>
-          <p>We built ACeS for our CS 4850 senior project with industry sponsor Cybriant and instructor Sharron Perry.</p>
-        </div>
-        <ul class="team">
-          <li>
-            <span class="initials" aria-hidden="true">SR</span>
-            <h3>Shaughan Reddy</h3>
-            <p class="team-focus">Zoho integration</p>
-            <p>Built the Zoho Analytics agent and worked on customer discovery, report generation, and agent activity tracing.</p>
-          </li>
-          <li>
-            <span class="initials" aria-hidden="true">BD</span>
-            <h3>Brandon Dulog</h3>
-            <p class="team-focus">Reviewer workspace</p>
-            <p>Built the slide and document editors, insights library, and the review and export workflow.</p>
-          </li>
-          <li>
-            <span class="initials" aria-hidden="true">GD</span>
-            <h3>Garrett Dasher</h3>
-            <p class="team-focus">Cloud deployment and security</p>
-            <p>Containerized the services for Cloud Run and implemented perimeter authentication and per-agent workload identities.</p>
-          </li>
-          <li>
-            <span class="initials" aria-hidden="true">ZS</span>
-            <h3>Zakaria Sherif</h3>
-            <p class="team-focus">Orchestration and report synthesis</p>
-            <p>Led system design and orchestration and built features for SentinelOne data, metric traceability, and report generation.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-inner">
-      <a class="wordmark" href="#top" aria-label="ACeS home"><span class="mark" aria-hidden="true"></span>ACeS</a>
-      <p>7371-UC · Computing Showcase</p>
-      <a class="top-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
-    </div>
-  </footer>
-
-  <dialog class="image-dialog" aria-labelledby="image-caption">
-    <div class="dialog-bar">
-      <p id="image-caption"></p>
-      <form method="dialog"><button type="submit" aria-label="Close screenshot" autofocus>×</button></form>
-    </div>
-    <img alt="">
-  </dialog>
-</body>
-</html>
+<body><a class="skip-link" href="#main">Skip to content</a><div class="page">
+<header><a class="wordmark" href="./" aria-label="ACeS home"><span class="mark" aria-hidden="true"></span>ACeS</a><p>CS 4850 · Section 01 <span>Fall 2026</span></p><a class="github" href="https://github.com/ACeS-Capstone-Project">Project GitHub</a></header>
+<main id="main">
+<section class="intro" aria-labelledby="project-title"><div>
+<p class="eyebrow">Final project submission · Kennesaw State University</p>
+<p class="project-id">Project P31-01 <span>Color: N/A</span></p>
+<h1 id="project-title">ACeS <span>Agentic Customer Success</span></h1>
+<p class="description">Evidence-backed cybersecurity and service reviews. ACeS brings source data, traceable metrics, and human approval into one reviewer workspace.</p>
+<p class="credits">Industry sponsor: <strong>Cybriant</strong> · Instructor: <strong>Sharron Perry</strong></p>
+</div><figure class="project-image"><img src="assets/acme-edit.webp" width="859" height="484" alt="ACeS reviewer workspace showing an editable quarterly review with a supporting chart."><figcaption>From source evidence to a reviewed report <span>Synthetic demo data</span></figcaption></figure></section>
+<section aria-labelledby="resources-title"><div class="section-label"><h2 id="resources-title">Project materials</h2><p>Direct access · No sign-in required</p></div>
+<nav class="resource-links" aria-label="Project submission documents and presentation">
+<a class="resource" href="documents/ACeS_Project_Overview.pdf" type="application/pdf"><span class="filetype">PDF</span><span><strong>Project overview</strong><small>Purpose, development &amp; final capabilities</small></span></a>
+<a class="resource" href="documents/ACeS_Showcase_Poster.pdf" type="application/pdf"><span class="filetype">PDF</span><span><strong>Showcase poster</strong><small>Computing showcase project summary</small></span></a>
+<a class="resource video-link" href="presentation.html"><span class="filetype">VIDEO</span><span><strong>Final presentation video</strong><small>14:49 · Current cut; narration incomplete</small></span></a>
+<a class="resource" href="https://github.com/ACeS-Capstone-Project"><span class="filetype">CODE</span><span><strong>Project GitHub account</strong><small>ACeS capstone project organization</small></span></a>
+</nav></section>
+<section aria-labelledby="team-title"><div class="section-label"><h2 id="team-title">Meet the team</h2><p>Team photos pending</p></div>
+<ul class="team">
+<li><div class="photo-pending" role="img" aria-label="Bio photo pending for Shaughan Reddy"><span>SR</span><small>Photo pending</small></div><div><h3>Shaughan Reddy</h3><p>Zoho integration</p><small>Source integration, discovery &amp; tracing</small></div></li>
+<li><div class="photo-pending" role="img" aria-label="Bio photo pending for Brandon Dulog"><span>BD</span><small>Photo pending</small></div><div><h3>Brandon Dulog</h3><p>Reviewer workspace</p><small>Editors, insights, review &amp; export</small></div></li>
+<li><div class="photo-pending" role="img" aria-label="Bio photo pending for Garrett Dasher"><span>GD</span><small>Photo pending</small></div><div><h3>Garrett Dasher</h3><p>Cloud deployment &amp; security</p><small>Service hosting, access &amp; identities</small></div></li>
+<li><div class="photo-pending" role="img" aria-label="Bio photo pending for Zakaria Sherif"><span>ZS</span><small>Photo pending</small></div><div><h3>Zakaria Sherif</h3><p>Orchestration &amp; report synthesis</p><small>System design, metrics &amp; traceability</small></div></li>
+</ul></section>
+</main>
+<footer><p>P31-01 · CS 4850 · Fall 2026</p><nav aria-label="Additional project links"><a href="https://github.com/ACeS-Capstone-Project/aces-showcase">Website source</a><a href="showcase.html">CDay showcase</a></nav></footer>
+</div></body></html>
